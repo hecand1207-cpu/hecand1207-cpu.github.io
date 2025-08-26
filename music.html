@@ -1,0 +1,307 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Música - Música Variable </title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    body {
+      background: linear-gradient(180deg, #1a1a1a 0%, #2c2c2c 100%);
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      padding-top: 80px;
+    }
+
+    .navbar {
+      background-color: #111;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      color: #f72585 !important;
+    }
+
+    .nav-link {
+      color: #fff !important;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #f72585 !important;
+    }
+
+    h2.section-title {
+      color: #f72585;
+      margin-top: 50px;
+      margin-bottom: 25px;
+      font-weight: 700;
+      border-bottom: 2px solid #f72585;
+      padding-bottom: 5px;
+    }
+
+    .music-card {
+      background-color: #222;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px #f72585;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .music-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #f72585;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .music-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .music-info {
+      padding: 10px 15px;
+    }
+
+    .music-info h5 {
+      margin: 0;
+      color: #fbbf24;
+      font-size: 1rem;
+      line-height: 1.2;
+    }
+
+    .genre-section {
+      margin-bottom: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"> Música Variable</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#nav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactenos.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link active" href="music.html">Mi Música</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+
+    <!-- ROCK -->
+    <section class="genre-section" id="rock">
+      <h2 class="section-title">Rock</h2>
+      <div class="row g-3">
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=fJ9rUzIMcZQ" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/9/9f/Queen_A_Night_at_the_Opera.png" alt="Bohemian Rhapsody" />
+            <div class="music-info">
+              <h5>Bohemian Rhapsody - Queen</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=l482T0yNkeo" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/b/b6/NirvanaNevermindalbumcover.jpg" alt="Smells Like Teen Spirit" />
+            <div class="music-info">
+              <h5>Smells Like Teen Spirit - Nirvana</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=ktvTqknDobU" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/0b/ImagineDragonsNightVisions.jpg" alt="Radioactive" />
+            <div class="music-info">
+              <h5>Radioactive - Imagine Dragons</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=eVTXPUF4Oz4" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/e/e5/Linkin_Park_Hybrid_Theory_Album_Cover.jpg" alt="In the End" />
+            <div class="music-info">
+              <h5>In the End - Linkin Park</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=2ZBtPf7FOoM" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/5/5c/Red_Hot_Chili_Peppers_-_Californication_album_cover.jpg" alt="Californication" />
+            <div class="music-info">
+              <h5>Californication - Red Hot Chili Peppers</h5>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- POP -->
+    <section class="genre-section" id="pop">
+      <h2 class="section-title">Pop</h2>
+      <div class="row g-3">
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=09R8_2nJtjg" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/5/52/Justin_Bieber_-_Purpose.png" alt="Sorry" />
+            <div class="music-info">
+              <h5>Sorry - Justin Bieber</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=3tmd-ClpJxA" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/94/Mark_Ronson_-_Uptown_Funk.png/220px-Mark_Ronson_-_Uptown_Funk.png" alt="Uptown Funk" />
+            <div class="music-info">
+              <h5>Uptown Funk - Mark Ronson ft. Bruno Mars</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=YQHsXMglC9A" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/4f/Adele_-_25_Album_Cover.jpg" alt="Hello" />
+            <div class="music-info">
+              <h5>Hello - Adele</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=CevxZvSJLk8" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/09/Katy_Perry_-_Roar.png" alt="Roar" />
+            <div class="music-info">
+              <h5>Roar - Katy Perry</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=OPf0YbXqDm0" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/f/fb/Bruno_Mars_-_24K_Magic.png" alt="24K Magic" />
+            <div class="music-info">
+              <h5>24K Magic - Bruno Mars</h5>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELECTRÓNICA -->
+    <section class="genre-section" id="electronica">
+      <h2 class="section-title">Electrónica</h2>
+      <div class="row g-3">
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=ZbZSe6N_BXs" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/7/7c/Coldplay_-_Everyday_Life_album_cover.jpg" alt="Titanium" />
+            <div class="music-info">
+              <h5>Titanium - David Guetta ft. Sia</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=YqeW9_5kURI" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/0/07/Avicii_-_Wake_Me_Up_cover.jpg" alt="Wake Me Up" />
+            <div class="music-info">
+              <h5>Wake Me Up - Avicii</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=60ItHLz5WEA" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/2/23/Marshmello_Alone.png" alt="Alone" />
+            <div class="music-info">
+              <h5>Alone - Marshmello</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=FzpVY2e6x6w" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/7/7c/Zedd_-_Clarity_cover.jpg" alt="Clarity" />
+            <div class="music-info">
+              <h5>Clarity - Zedd ft. Foxes</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=bM7SZ5SBzyY" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/2/2f/Calvin_Harris_-_Summer.png" alt="Summer" />
+            <div class="music-info">
+              <h5>Summer - Calvin Harris</h5>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SALSA -->
+    <section class="genre-section" id="salsa">
+      <h2 class="section-title">Salsa</h2>
+      <div class="row g-3">
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=ZoNqNnWjQOI" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/3/3d/Willie_Col%C3%B3n_-_Asalto_Navide%C3%B1o.jpg" alt="Idilio" />
+            <div class="music-info">
+              <h5>Idilio - Willie Colón</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=CDl9ZMfj6aE" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Fania_All_Stars_-_Live_at_the_Cool_Room.jpg" alt="Pedro Navaja" />
+            <div class="music-info">
+              <h5>Pedro Navaja - Fania All Stars</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=xLshB-yl1cg" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/f/f9/Marc_Anthony_-_3.0.png" alt="Vivir Mi Vida" />
+            <div class="music-info">
+              <h5>Vivir Mi Vida - Marc Anthony</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=s9Fch_m1v_s" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/9/94/Gilberto_Santa_Rosa_-_Irrepetible.jpg" alt="Que Manera de Quererte" />
+            <div class="music-info">
+              <h5>Que Manera de Quererte - Gilberto Santa Rosa</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-2 col-6">
+          <a href="https://www.youtube.com/watch?v=0s-y_R9bz3k" target="_blank" class="music-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/40/El_Gran_combo_-_Aquí_Estoy_Yo_album_cover.jpg" alt="Aquí Estoy Yo" />
+            <div class="music-info">
+              <h5>Aquí Estoy Yo - El Gran Combo</h5>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+            
